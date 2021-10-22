@@ -1,6 +1,7 @@
 @charset "UTF-8";
 @import url("font.css");
 body {
+    background-color:#ffffff;
     font-family:'Montserrat';
     font-weight:400;
     font-size:1rem;
@@ -16,7 +17,189 @@ body {
     background-color:black;
     color:white;
 }
+.green-btn {
+    background-color:#13ce66;
+    border:none;
+}
+h1 {
+    font-size:4rem;
+}
+h2 {
+    font-size:3rem;
+}
+h3 {
+    font-size:1rem;
+    letter-spacing:0.6px;
+    margin-bottom:5px;
+}
+h1,h2,h3,h4 {
+    font-weight:700;
+    line-height:1.25;
+}
+p {
+    font-size:1.25rem;
+    line-height:1.75;
+}
+.p2 {
+    font-size:0.75rem;
+    line-height:1.5;
+}
+.p3 {
+    font-size:0.65rem;
+    line-height:1.5;
+    font-style:italic;
+}
+.p4 {
+    font-size:0.9rem;
+    line-height:1.2rem;
+}
+.p5 {
+    font-size:18px;
+    font-weight:300;
+}
+a{
+    text-decoration:none;
+}
+#hero-box1 {
+    transform:translate(0px,100px);
+}
+#hero-box2 {
+    transform:translate(-70px,260px);
+}
+.section2 , .section-tech-heroes , .section-work , .section-clients ,
+ .section-fund , .section-jobs , .section-founder {
+    margin-top:10rem;
+}
+#section2-box2 {
+    transform:translate(120px,-30px);
+}
+#section2-box3 {
+    transform:translate(-50px,50px);
+    z-index:-2;
+}
+.section2-overlay {
+    left:-30px;
+    top:10px;
+}
+.section2-overlay::after  {
+    content:'';
+    background:url('../assets/images/blue-almond-shape.png') no-repeat center center/cover;
+    position:absolute;
+    height:280px;
+    top:-80px;
+    left:50px;
+    width:280px;
+    z-index:-1;
+}
+.section-work {
+    margin-top:8rem;
+}
+.section-work .box1,.box2,.box3 {
+    width:100%;
+    height:230px;
+    border-radius:20px;
+    margin-bottom:1rem;
+    padding:20px;
+    background-color:antiquewhite;
+}
+/* Slider styling Start Here */
+.swiper {
+    width: 100%;
+    height: 100%;
+    margin-top:3rem;
+  }
 
-header ul li a{
-    font-weight:600;
+  .swiper-slide {
+    text-align: center;
+    font-size: 1.25rem;
+    font-family:'Montserrat';
+    font-weight:400;
+    line-height:1.75;
+
+    /* Center slide text vertically */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .swiper-button-prev{
+      padding-left:4rem !important;
+  }
+  .swiper-button-next{
+    padding-right:4rem !important;
+}
+.swiper-button-next:after, .swiper-button-prev:after {
+    content:'';
+    font-family:none !important;
+}
+.section-clients {
+    background-color: aqua;
+    height:100vh;
+}
+/* Slider Styling End Here */
+#job-box1 {
+    width:400px !important;
+    transform:translate(150px);
+}
+#job-box1 #job-box1-img{
+    background-repeat:no-repeat !important;
+    background-position:center !important;
+    background-size:cover !important;
+    width:90% !important;
+}
+#job-box2 {
+    width:450px !important;
+    transform:translate(600px,-50px);
+}
+#job-box2 #job-box2-img{
+    background-repeat:no-repeat !important;
+    background-position:center !important;
+    background-size:cover !important;
+    width:50% !important;
+}
+#job-box3 {
+    width:500px !important;
+    transform:translate(300px,-50px);
+}
+#job-box3 #job-box3-img{
+    background-repeat:no-repeat !important;
+    background-position:center !important;
+    background-size:cover !important;
+    width:30% !important;
+}
+@media screen and (max-width:992px) {
+    #hero-boxes {
+        height:450px;
+        margin-bottom:100px;
+    }
+    #hero-box1 {
+        transform:translate(90px,40px);
+    }
+    #hero-box2 {
+        transform:translate(0px,180px);
+    }
+    #section2-box3 {
+        z-index:2;
+        transform: translate(-20px,-20px);
+    }
+    #job-box1 , #job-box2 , #job-box3 {
+        width:400px !important;
+        transform:translate(0px,0px);
+        margin:0px auto 2rem auto;
+    }
 }

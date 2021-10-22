@@ -6,13 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/slider/style.css">
     <link rel="stylesheet" href="css/style.css">
     <!-- Icon link ---->
     <link rel="icon" type="image/png" href="assets/images/logo.png">
     <title>Home | Programmers Brain</title>
 </head>
 <body>
-    <section class="">
+    <!-- Hero Section start -->
+    <section class="py-2">
         <div class="container px-lg-0">
             <header class="">
                <div class="row my-2 g-0">
@@ -23,12 +25,12 @@
                             </a>
                         </div>
                         <div class="align-self-center">
-                            <a href="#header-button" data-tg-toggle="collapse">
+                            <a href="#header-button,#header-list" data-bs-toggle="collapse">
                                 <span class="d-lg-none fas fa-bars text-dark fs-1 text-primary"></span>
                             </a>
                         </div>  
                    </div>
-                   <div class="col-12 col-lg-7 text-center d-none d-lg-block coppalse" id="header-list">
+                   <div class="col-12 col-lg-7 text-center collapse d-lg-block" id="header-list">
                        <ul class="list-unstyled d-flex flex-column flex-lg-row justify-content-end pt-3">
                            <li class="ms-lg-5 my-3 my-lg-0">
                                <a class="text-dark text-decoration-none" href="#">ABOUT</a>
@@ -44,16 +46,269 @@
                              </li>
                        </ul>
                    </div>
-                   <div class="col-12 col-lg-3 text-center text-lg-end d-none d-lg-block collapse" id="header-button">
-                       <div class="">
+                   <div class="col-12 col-lg-3 text-center text-lg-end">
+                       <div class="collapse d-lg-block" id="header-button">
                            <button class="button">CONNECT WITH US</button>
                        </div>
                    </div>
                </div>
             </header>
+            <div class="row g-0">
+                <div class="col-12 col-lg-6 py-5">
+                    <h1>IMPROVING LIVES WITH TECHNOLOGY</h1>
+                    <p class="mt-4 mb-4">We're a software product team that gets shit done, brilliantly!</p>
+                    <button class="button mt-2">CONNECT WITH US</button>
+                </div>
+                <div class="col-12 col-lg-6" id="hero-boxes">
+                    <div class="d-flex justify-content-start align-items-start w-50 bg-light py-2 shadow" id="hero-box1">
+                        <div class="px-1 align-self-start">
+                            <img src="assets/images/jetrock-logo.png" alt="jetrock-logo" width="80px">
+                        </div>
+                        <div class="px-0">
+                            <p class="p2 mb-2">"They kept on top of the project and were very responsive."</p>
+                            <p class="p2 mb-0">Founder, Managing Partner, JetRock 2020</p>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-center align-items-start w-50 bg-light pt-3 shadow" id="hero-box2">
+                        <div class="px-1 align-self-start">
+                            <img src="assets/images/tam-logo.png" alt="tam-logo" width="80px">
+                        </div>
+                        <div class="px-0">
+                            <p class="p2 mb-2">"Feedback from executives, public, everyone has been overwhelmingly positive."</p>
+                            <p class="p3 mb-0">Scot W. of Texas A&M Muster 2020</p>
+                            <a href="#" class="p2 mb-2 text-decoration-none">VIEW CASE STUDY</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
+    <!-- Hero Section End -->
+    <section class="section2">
+        <div class="container px-lg-0">
+            <div class="row g-0 d-flex">
+                <div class="col-12 col-lg-7 order-2 order-lg-1 align-self-center align-self-lg-none" id="section2-boxes">
+                    <div class="d-flex justify-content-between align-items-center w-50 bg-light my-2 shadow" id="section2-box1">
+                        <div class="mx-auto pt-3">
+                            <p class="p2 fw-bold">DISCOVERY & STRATEGY</p>
+                        </div>
+                        <div class="">
+                            <img src="assets/images/img1.jpg" alt="jetrock-logo" width="130px">
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center w-50 bg-light my-2 shadow-lg" id="section2-box2">
+                        <div>
+                            <img src="assets/images/img1.jpg" alt="jetrock-logo" width="120px">
+                        </div>
+                        <div class="mx-auto pt-3">
+                            <p class="p2 fw-bold">DESIGN,UX & BRANDING</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div class="d-flex section2-overlay align-items-center position-relative">
+                            <img src="assets/images/shield-code.png" alt="Sheild code" width="100px">
+                            <h3 class="fw-light fs-4">DEVELOPMENT</h3>
+                        </div>
+                        <div class="d-flex w-50 align-items-center bg-light my-2 shadow" id="section2-box3">
+                            <div class="mx-auto pt-3">
+                                <p class="p2 fw-bold">LAUNCH & SUPORT</p>
+                            </div>
+                            <div class="">
+                                <img class="img-fluid" src="assets/images/img1.jpg" alt="jetrock-logo" width="170px">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-5 order-1 order-lg-2 align-self-center">
+                    <h2>WHAT MAKES US DIFFERENT</h2>
+                    <p class="py-3 fw-light">We tailor our services to each project, bringing your bold idea to life! From concept to launch, our team delivers products and services that create wow experiences.</p>
+                    <a href="#">LEARN MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-tech-heroes">
+        <h2 class="text-center pt-5 pb-3">YOUR TECH HEROES</h2>
+        <p class="text-center pb-3">Let's take over the world with your product.</p>
+        <a class="d-block text-center" href="#">VIEW YOUR TEAM</a>
+        <div id="slider">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div>
+                            <img src="assets/images/slider-img1.png" alt="Slider img 1">
+                        </div>
+                        <div>
+                            <img src="assets/images/slider-img1-2.png" alt="Slider img 2">
+                            <p class="p3 pb-5">Alvin Jackson, Senior Experience Designer</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img src="assets/images/slider-img2.png" alt="Slider img 3">
+                        </div>
+                        <div>
+                            <img src="assets/images/slider-img2-2.png" alt="Slider img 4">
+                            <p class="p3 pb-5">Christina Harder, Senior Web Developer</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img src="assets/images/slider-img3.png" alt="Slider img 5">
+                        </div>
+                        <div>
+                            <img src="assets/images/slider-img3-2.png" alt="Slider img 6">
+                            <p class="p3 pb-5">Simon Timms, Principal Architect</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img src="assets/images/slider-img4.png" alt="Slider img 7">
+                        </div>
+                        <div>
+                            <img src="assets/images/slider-img4-2.png" alt="Slider img 8">
+                            <p class="p3 pb-5">Mac Chambers, Senior Software Engineer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next text-dark">
+                    <span class="fas fa-arrow-right fs-1"></span>
+                </div>
+                <div class="swiper-button-prev text-dark">
+                    <span class="fas fa-arrow-left fs-1"></span>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+    <section class="section-work">
+        <div class="container px-lg-0">
+            <div class="row g-0">
+                <div class="col-12 col-lg-6 pt-5">
+                    <h2 class="mt-4">HOW WE WORK</h2>
+                    <p class="py-4">We use an entrepreneurial approach to get you to market fast. Our clients' businesses are at all stages and sizes, we build new product ideas for Fortune 500 corporations to early-stage startups and everything in between.</p>
+                    <button type="button" class="button shadow green-btn">LEARN ABOUT OUR SERVICES</button>
+                </div>
+                <div class="col-12 col-lg-5 ms-auto" id="boxes">
+                    <div class="box1 border">
+                        <h3 class="text-center">DISCOVERY</h3>
+                    </div>
+                    <div class="box2">
+                        <h3 class="text-center">DESIGN</h3>
+                    </div>
+                    <div class="box3">
+                        <h3 class="text-center">DEVELOP</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-clients text-center d-flex flex-column justify-content-center">
+        <h2>happy clients</h2>
+        <p class="py-2">WORLD CLASS BRANDS TRUST US TO BE INVENTIVE</p>
+        <a href="#">VIEW MORE</a>
+    </section>
+    <section class="section-fund">
+        <div class="row justify-content-center text-center g-0">
+            <div class="col-10 col-lg-6">
+                <h2 class="py-3">CARES FUND</h2>
+                 <p>10% of proceeds are donated to our Inventive Cares Fund. Every Inventive client enables us to improving lives with technology for nonprofits, veterans, women in tech, and first responders.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section-jobs">
+        <div class="container px-lg-0 mb-4">
+            <div class="d-flex bg-light" id="job-box1">
+                <div id="job-box1-img" style="background:url('assets/images/slider-img1.png');">
+                    <div width=""></div>
+                </div>
+                <div class="p-3 w-100">
+                    <h3>WOMEN IN TECH</h3>
+                    <p class="p4 m-0 p-0">Together, we advance women entrepreneurs by building products and providing services to grow their companies.</p>
+                </div>
+            </div>
+            <div class="d-flex bg-light" id="job-box2">
+                <div id="job-box2-img" style="background:url('assets/images/slider-img2.png');">
+                    <div width=""></div>
+                </div>
+                <div class="p-3 w-100">
+                    <h3>FIRST RESPONDERS</h3>
+                    <p class="p4 m-0 p-0">The least we can do is give back to people who put their life in danger to keep us safe.</p>
+                </div>
+            </div>
+            <div class="d-flex bg-light" id="job-box3">
+                <div id="job-box3-img" style="background:url('assets/images/slider-img3.png');">
+                    <div width=""></div>
+                </div>
+                <div class="p-3 w-100">
+                    <h3>VETERANS</h3>
+                    <p class="p4 m-0 p-0">Your partnership supports our veterans with a variety of programs helping grow careers, build businesses, and empower those who have served us.</p>
+                </div>
+            </div>
+        </div> 
+    </section>
+    <section class="section-founder">
+        <h2 class="text-center">KEEPING EVERYONE HAPPY</h2>
+        <div class="swiper mySwiper2">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="row justify-content-center align-items-center">
+                        <div class="col-lg-5 col-12">
+                            <div class="">
+                                <p>OVERALL, THEY’VE BEEN A KEY STRATEGIC PARTNER AS WE CONTINUE TO BUILD OUR BRAND AND SELL OUR PRODUCTS ONLINE.</p>
+                                <p class="p5">Mark Lewis, CO-founder and VP of Marketing Prograde Digital</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-12">
+                            <div class="">
+                                <img src="assets/images/mark_testimonial_photo.png" alt="Testimonial image 1">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="row justify-content-center align-items-center">
+                        <div class="col-lg-5 col-12">
+                            <div class="">
+                                <p>THEIR ATTITUDE AND CULTURE WERE MOST IMPRESSIVE... THEY'RE ALL VERY HIGH-FUNCTIONING GENIUSES.</p>
+                                <p class="p5">Josh Feinberg, Co-Founder of Tenavox and Otso</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-12">
+                            <div class="">
+                                <img src="assets/images/testimonial2.png" alt="Testimonial image 2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="row justify-content-center align-items-center">
+                        <div class="col-lg-5 col-12">
+                            <div class="">
+                                <p>OUR PROJECT WENT SO WELL. THE FEEDBACK FROM EXECUTIVES, THE PUBLIC, EVERYONE HAS BEEN OVERWHELMINGLY POSITIVE. IT'S A SLAM DUNK SO MUCH SO THAT WE'LL HAVE TO DO IT AGAIN NEXT YEAR.</p>
+                                <p class="p5">Scot Walker, Assistant VP of Former Students. Texas A&M</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-12">
+                            <div class="">
+                                <img src="assets/images/testimonial3.png" alt="Testimonial image 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next text-dark">
+                <span class="fas fa-arrow-right fs-1"></span>
+            </div>
+            <div class="swiper-button-prev text-dark">
+                <span class="fas fa-arrow-left fs-1"></span>
+            </div>
+            <div class="swiper-pagination"></div>
+         </div>
     </section>
 
     <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/slider/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
