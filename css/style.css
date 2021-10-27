@@ -17,9 +17,26 @@ body {
     background-color:black;
     color:white;
 }
+.button1 {
+    padding:10px 15px;
+    border:2px solid black;
+    border-radius:5px;
+    font-size:1.1rem;
+    font-weight:600;
+    line-height:1.5rem;
+    background-color:black;
+    color:white;
+}
 .green-btn {
     background-color:#13ce66;
     border:none;
+}
+.btn-hover-black {
+    transition:all 500ms;
+}
+.btn-hover-black:hover {
+    background-color:black;
+    color:white;
 }
 h1 {
     font-size:4rem;
@@ -60,6 +77,33 @@ p {
 a{
     text-decoration:none;
 }
+.btn2:hover {
+    color:white;
+}
+.bottom-transform { 
+    position:relative;
+    padding-bottom:5px;
+}
+.bottom-transform::after {
+    content:'';
+    position:absolute;
+    width:100%;
+    height:3px;
+    background-color:black;
+    bottom:0;
+    left:0;
+    transform:scaleX(0);
+    transition:transform 300ms;
+}
+.header-last-item .bottom-transform::after {
+    background-color:white;
+}
+li:hover .bottom-transform::after {
+    transform:scale(1);
+}
+.bottom-transform:hover::after {
+    transform:scale(1);
+}
 #hero-box1 {
     transform:translate(0px,100px);
 }
@@ -67,7 +111,7 @@ a{
     transform:translate(-70px,260px);
 }
 .section2 , .section-tech-heroes , .section-work , .section-clients ,
- .section-fund , .section-jobs , .section-founder {
+ .section-fund , .section-jobs , .section-founder , .form-section , .about-section , .founder-story-section, footer {
     margin-top:10rem;
 }
 #section2-box2 {
@@ -182,6 +226,44 @@ a{
     background-size:cover !important;
     width:30% !important;
 }
+.form-section input {
+    background-color:#f5f8fa;
+    border:1px solid #f5f8fa;
+}
+.form-section .form-button {
+    background-color:#13ce66;
+    color:white;
+    border-radius:3px;
+}
+.form-section input {
+    padding:0.5rem 0.5rem;
+    border:1px solid #cbd6e2;
+}
+.form-section textarea {
+    width:100%;
+    height:62px;
+    background-color:#f5f8fa;
+    border:1px solid #cbd6e2;
+}
+footer {
+    background-color:#00171b;
+    color:white;
+}
+footer hr {
+    border:1px solid rgba(0,0,0,0.1);
+}
+footer a {
+    color:#0ba7ff;
+}
+/* About page style start here */
+.staff {
+    border-radius:20px;
+}
+.about-container {
+    border-radius:15px;
+    padding:7rem 19rem;
+}
+/* About page style end here */
 @media screen and (max-width:992px) {
     #hero-boxes {
         height:450px;
@@ -201,5 +283,15 @@ a{
         width:400px !important;
         transform:translate(0px,0px);
         margin:0px auto 2rem auto;
+    }
+
+    .swiper-button-prev{
+        padding-left:1rem !important;
+    }
+    .swiper-button-next{
+        padding-right:1rem !important;
+    }   
+    .about-container {
+        padding:6rem 5rem;
     }
 }
